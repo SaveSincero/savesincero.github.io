@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{CABECA}}
+  <!-- Só as letras japonesas usadas na abertura -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&text=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E3%83%97%E3%83%AC%E3%82%A4&display=swap">
+</head>
+<body class="casa">
+  <!-- Página montada por fontes/gerar.py. Edite o modelo ou as fichas, não este arquivo. -->
+
+{{TOPO}}
+
+  <main>
+    <!-- ABERTURA: a frase aparece em inglês e o disquete traduz -->
+    <section class="abertura" id="inicio">
+      <div class="miolo">
+        <div class="texto">
+          <h1 aria-label="Jogue em português"><span>Jogue em</span> <span>português</span></h1>
+        </div>
+        <div class="palco" aria-hidden="true">
+          <div class="disquete">
+            <span class="trilho"></span>
+            <span class="metal"></span>
+            <span class="etiqueta"><img src="imagens/marca-save.png" width="456" height="156" alt=""><img src="imagens/marca-sincero.png" width="712" height="196" alt=""></span>
+            <span class="furo"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOSTRA: o disquete da abertura entra no leitor e o jogo aparece -->
+    <section class="mostra" id="mostra" aria-label="Jogos legendados em português">
+      <div class="leitor" aria-hidden="true"><div class="miolo"><span class="fenda"></span><span class="luz"></span></div></div>
+      <div class="tela">
+{{MOSTRA}}
+      </div>
+    </section>
+
+    <!-- TRADUÇÕES -->
+    <section class="traducoes" id="traducoes">
+      <div class="miolo">
+        <div class="titulo">
+          <h2>Traduções</h2>
+          <a class="ir" href="traducoes.html">Ver todas as traduções</a>
+        </div>
+        <ul class="destaques">
+{{JOGOS}}
+        </ul>
+      </div>
+    </section>
+
+    <!-- VÍDEOS -->
+    <section class="videos" id="videos">
+      <div class="miolo">
+        <div class="titulo">
+          <h2>Últimos vídeos</h2>
+          <a class="ir" href="https://www.youtube.com/@SaveSincero">Ver o canal no YouTube</a>
+        </div>
+        <div class="grade">
+{{VIDEOS}}
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE: escrito na etiqueta do disquete -->
+    <section class="sobre" id="sobre">
+      <div class="miolo">
+        <div class="papel">
+          <div class="quem">
+            <h2>Sobre o canal</h2>
+            <p>Muito jogo bom nunca saiu em português. Eu traduzo esses jogos e conto no YouTube como eles foram feitos, com opinião sincera.</p>
+            <a class="baixar" href="https://www.youtube.com/@SaveSincero?sub_confirmation=1">Inscrever-se no canal</a>
+          </div>
+          <div class="como">
+            <h3>Como eu traduzo um jogo</h3>
+            <ol>
+              <li>Tiro os textos de dentro do jogo. Só o Sleeping Dogs tem mais de 20 mil linhas.</li>
+              <li>Traduzo menus, missões e falas. Quando a letra do jogo não tem acento, eu desenho.</li>
+              <li>Coloco tudo de volta e testo no próprio jogo antes de publicar.</li>
+            </ol>
+          </div>
+          <nav aria-label="Redes do canal">
+            <a href="https://www.youtube.com/@SaveSincero"><b>YouTube</b> Vídeos e Shorts</a>
+            <a href="https://github.com/SaveSincero"><b>GitHub</b> Arquivos das traduções</a>
+            <a href="https://x.com/SaveSincero"><b>X</b> Aviso de tradução nova</a>
+            <a href="https://www.tiktok.com/@save.sincero"><b>TikTok</b> Vídeos curtos</a>
+            <a href="https://www.instagram.com/savesincero/"><b>Instagram</b> Vídeos curtos</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{{RODAPE}}
+  <script src="menu.js"></script>
+  <script src="abertura.js"></script>
+  <script src="tela.js"></script>
+</body>
+</html>

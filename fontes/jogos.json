@@ -1,0 +1,148 @@
+[
+  {
+    "nome": "Jak II",
+    "onde": "PS2 e PC (OpenGOAL)",
+    "resumo": "O jogo todo no PS2. No PC, as legendas de todas as cenas.",
+    "link": "https://github.com/SaveSincero/jak2-traducao-ptbr",
+    "arte": "imagens/jak-arte.jpg",
+    "logo": "",
+    "video": {
+      "titulo": "Por que Jak II mudou TANTO?",
+      "link": "https://www.youtube.com/watch?v=O5q3mIZZ29I",
+      "imagem": "imagens/video-jak-2.jpg"
+    },
+    "pagina": "jak-ii",
+    "em_portugues": [
+      "Menus, missões e dicas (PS2)",
+      "Legendas de todas as cenas, com acentos (PS2 e PC)",
+      "Português com a bandeira do Brasil na lista de idiomas do jogo"
+    ],
+    "em_ingles": [
+      "As vozes",
+      "Algumas palavras desenhadas como imagem, como LAP e TIME nas corridas"
+    ],
+    "fotos": [
+      [
+        "imagens/jak-2-legendas-em-portugues.jpg",
+        "Legenda das cenas"
+      ],
+      [
+        "imagens/jak-2-salvar.jpg",
+        "Tela de salvar"
+      ],
+      [
+        "imagens/jak-2-legenda-keira.jpg",
+        "Diálogo com a Keira"
+      ],
+      [
+        "imagens/jak-2-opcoes.jpg",
+        "Menu de opções"
+      ]
+    ],
+    "versoes": [
+      {
+        "nome": "PS2",
+        "arquivo": "termina em .xdelta",
+        "precisa": "Sua cópia do Jak II americano (SCUS-97265) em ISO, feita do seu disco. Outras versões não servem.",
+        "passos": [
+          "Faça uma cópia da sua ISO, porque a tradução é gravada por cima do arquivo.",
+          "Baixe e abra o <a href=\"https://github.com/marco-calautti/DeltaPatcher/releases\">Delta Patcher</a>, no Windows.",
+          "Em <b>Original file</b>, escolha a ISO. Em <b>XDelta patch</b>, escolha a tradução.",
+          "Clique em <b>Apply patch</b>.",
+          "Abra o jogo no PCSX2 e vá em <b>Options → Game Options → Subtitle Language → Português</b>."
+        ]
+      },
+      {
+        "nome": "PC (OpenGOAL)",
+        "arquivo": "tem OpenGOAL no nome",
+        "precisa": "O Jak II já funcionando no PC pelo OpenGOAL. Os menus de lá já vêm em português, e esta tradução traz as cenas.",
+        "passos": [
+          "Extraia o arquivo baixado.",
+          "No OpenGOAL, abra o Jak II e clique em <b>Avançado → Abrir pasta de dados de jogos</b>.",
+          "Entre em <b>game\\assets\\jak2\\subtitle</b> e coloque lá o arquivo <b>subtitle_lines_pt-BR.json</b>, no lugar do que existe.",
+          "De volta ao OpenGOAL, clique em <b>Avançado → Compilar</b>.",
+          "No jogo, em <b>Opções → Opções do Jogo</b>, ligue <b>Legendas</b> e escolha <b>Português (Brasil)</b>."
+        ]
+      }
+    ],
+    "data": "2026-12-08",
+    "gameplay": {
+      "video": "videos/jak-ii-gameplay.mp4",
+      "capa": "videos/jak-ii-gameplay.jpg",
+      "credito": ""
+    },
+    "mostra": {
+      "video": "videos/jak-ii.mp4",
+      "capa": "videos/jak-ii.jpg",
+      "credito": ""
+    }
+  },
+  {
+    "nome": "Sleeping Dogs",
+    "onde": "PC (Steam)",
+    "resumo": "Menus, missões, legendas maiores e todas as DLCs.",
+    "link": "https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr",
+    "arte": "imagens/sd-arte.jpg",
+    "logo": "imagens/sd-logo.png",
+    "video": {
+      "titulo": "Sleeping Dogs: o jogo que se recusou a morrer",
+      "link": "https://www.youtube.com/watch?v=1DqwtIQDSZI",
+      "imagem": "imagens/video-sleeping-dogs.jpg"
+    },
+    "pagina": "sleeping-dogs",
+    "em_portugues": [
+      "Menus, mapa, celular, lojas e tutoriais",
+      "Missões e objetivos",
+      "Legendas de todas as falas, com letra maior que a original",
+      "Todas as DLCs"
+    ],
+    "em_ingles": [
+      "As vozes, em inglês e cantonês",
+      "Placas e cartazes do cenário"
+    ],
+    "fotos": [
+      [
+        "imagens/sleeping-dogs-legendas-em-portugues.jpg",
+        "Legenda com letra maior"
+      ],
+      [
+        "imagens/sleeping-dogs-menu.jpg",
+        "Menu principal"
+      ],
+      [
+        "imagens/sleeping-dogs-celular.jpg",
+        "Celular do Wei"
+      ],
+      [
+        "imagens/sleeping-dogs-mapa.jpg",
+        "Mapa"
+      ]
+    ],
+    "versoes": [
+      {
+        "nome": "PC",
+        "arquivo": "termina em .zip",
+        "precisa": "O Sleeping Dogs: Definitive Edition da Steam. A versão de 2012 e as de outras lojas não servem.",
+        "passos": [
+          "Feche o jogo e extraia o arquivo baixado em qualquer pasta.",
+          "Dê dois cliques em <b>instalar.bat</b>. Ele acha o jogo sozinho.",
+          "Digite <b>1</b> e aperte Enter. Espere aparecer <b>Tradução instalada!</b>",
+          "Abra o jogo pela Steam e ligue as legendas em <b>Opções > Jogo e Controle</b>."
+        ],
+        "dica": "Para voltar ao inglês, abra o instalar.bat e escolha a opção 2."
+      }
+    ],
+    "data": "2026-12-21",
+    "gameplay": {
+      "video": "videos/sleeping-dogs-gameplay.mp4",
+      "capa": "videos/sleeping-dogs-gameplay.jpg",
+      "credito": "<a href=\"https://www.youtube.com/watch?v=VwaD29ZQjAA\">Mr. Free Gameplay</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/deed.pt-br\">CC BY</a>, editado e legendado"
+    },
+    "mostra": {
+      "video": "videos/sleeping-dogs.mp4",
+      "capa": "videos/sleeping-dogs.jpg",
+      "credito": "<a href=\"https://www.youtube.com/watch?v=VwaD29ZQjAA\">Mr. Free Gameplay</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/deed.pt-br\">CC BY</a>, editado e legendado"
+    },
+    "foto_inicio": "imagens/sleeping-dogs-legenda-perto.jpg"
+  }
+]

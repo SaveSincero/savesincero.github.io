@@ -1,0 +1,14 @@
+Título: Escreva aqui o título
+Resumo: Uma frase que aparece na lista de assuntos
+Imagem:
+Vídeo:
+
+O texto começa depois da linha em branco. Deixe uma linha em branco entre um parágrafo e outro.
+
+## Um subtítulo começa com dois jogos da velha
+
+Para **destacar** uma palavra, use dois asteriscos de cada lado.
+Para um link, escreva assim: [nome do link](https://www.youtube.com/@SaveSincero).
+
+- Uma lista começa com um traço
+- Cada item fica em uma linha

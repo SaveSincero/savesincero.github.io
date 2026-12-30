@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{CABECA}}
+</head>
+<body>
+  <!-- Página montada por fontes/gerar.py. Edite o modelo ou as fichas, não este arquivo. -->
+
+{{TOPO}}
+
+  <main class="jogo">
+    <!-- O jogo e o botão de baixar -->
+    <section class="ficha miolo">
+      <div class="mini" aria-hidden="true">
+        <span class="trilho"></span><span class="metal"></span>
+        <span class="arte">{{ARTE}}</span>
+      </div>
+      <div>
+        <h1>{{NOME}} em português</h1>
+        <p class="onde">{{ONDE}}</p>
+        <p class="resumo">{{RESUMO}}</p>
+        <p class="acoes"><a class="baixar" href="{{LINK}}/releases/latest">Baixar a tradução</a> <a class="ir" href="#instalar">Ver como instalar</a></p>
+        <p class="aviso">O arquivo fica no GitHub. O jogo não vem junto.</p>
+      </div>
+    </section>
+{{MOSTRA}}
+
+    <!-- Fotos do jogo já traduzido -->
+    <section class="fotos miolo" aria-label="Fotos do jogo em português">
+{{FOTOS}}
+    </section>
+
+    <section class="linguas miolo">
+      <div><h2>Em português</h2><ul>{{EM_PORTUGUES}}</ul></div>
+      <div><h2>Continua em inglês</h2><ul>{{EM_INGLES}}</ul></div>
+    </section>
+
+    <section class="instalar" id="instalar">
+      <div class="miolo">
+        <h2>Como instalar</h2>
+        <div class="versoes">
+{{VERSOES}}
+        </div>
+        <p class="ajuda">Deu algum erro? Veja as <a href="{{LINK}}#-dúvidas-frequentes">dúvidas frequentes</a> ou <a href="{{LINK}}/issues">conte o que aconteceu</a>.</p>
+      </div>
+    </section>
+{{VIDEO}}
+  </main>
+
+{{RODAPE}}
+  <script src="menu.js"></script>
+  <script src="tela.js"></script>
+</body>
+</html>
