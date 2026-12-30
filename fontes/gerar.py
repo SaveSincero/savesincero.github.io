@@ -11,6 +11,16 @@ aqui = Path(__file__).parent
 site = Path(sys.argv[2]) if len(sys.argv) > 2 else aqui.parent / "site"
 fichas = Path(sys.argv[1]) if len(sys.argv) > 1 else aqui / "jogos.json"
 jogos = sorted(json.loads(fichas.read_text(encoding="utf-8")), key=lambda j: j["data"], reverse=True)
+prontos = {j["link"]: j for j in jogos}
+
+# O que o traducoes.py achou no GitHub: a versão mais nova de cada jogo, e jogos que ainda não têm ficha
+achadas = aqui / "traducoes.json"
+for t in json.loads(achadas.read_text(encoding="utf-8")) if achadas.is_file() else []:
+    if t["link"] in prontos:
+        prontos[t["link"]].update(versao=t["versao"], versao_data=t["versao_data"])
+    else:
+        jogos.append({**t, "logo": "", "fotos": [[t["arte"], "Banner"]], "sem_ficha": True})
+jogos.sort(key=lambda j: j["data"], reverse=True)
 
 textos = assuntos.ler_todos(aqui / "assuntos", site)
 
@@ -20,9 +30,10 @@ def conferir(imagem):
     return e(imagem)
 
 def cartao(j):
+    endereco = j["link"] if j.get("sem_ficha") else j["pagina"] + ".html"  # sem ficha, vai direto ao GitHub
     logo = f'<img class="logo-jogo" src="{conferir(j["logo"])}" alt="">' if j["logo"] else ""
     return f'''          <li>
-            <a href="{e(j["pagina"])}.html">
+            <a href="{e(endereco)}">
               <div class="mini" aria-hidden="true">
                 <span class="trilho"></span><span class="metal"></span>
                 <span class="arte"><img src="{conferir(j["arte"])}" alt="">{logo}</span>
@@ -97,6 +108,12 @@ def creditos(trechos):
     linhas = dict.fromkeys(f'<p>Vídeo de {e(j["nome"])}: {t["credito"]}.</p>' for j, t in trechos if t["credito"])
     return "".join(linhas)
 
+def versao_atual(j):
+    if not j.get("versao"):
+        return ""
+    ano, mes, dia = map(int, j["versao_data"].split("-"))
+    return f'<p class="aviso">Versão {e(j["versao"].lstrip("v"))}, de {dia} de {assuntos.MESES[mes - 1]} de {ano}.</p>'
+
 def pagina_do_jogo(j):
     # Primeiro o gameplay, depois a cena legendada
     trechos = [(j, j[k]) for k in ("gameplay", "mostra") if j.get(k)]
@@ -127,7 +144,7 @@ def pagina_do_jogo(j):
         ARTE=f'<img src="{conferir(j["arte"])}" alt="">{logo}', FOTOS=fotos,
         EM_PORTUGUES=itens(j["em_portugues"]), EM_INGLES=itens(j["em_ingles"]),
         VERSOES="\n".join(versao(x, len(j["versoes"]) == 1) for x in j["versoes"]), VIDEO=bloco,
-        MOSTRA=mostra, CREDITO=creditos(trechos))
+        MOSTRA=mostra, CREDITO=creditos(trechos), VERSAO=versao_atual(j))
 
 novos = jogos[:NO_INICIO]
 
@@ -146,7 +163,8 @@ montar("modelo-traducoes.html", "traducoes.html", "Todas as traduções | Save S
     "Lista de jogos traduzidos para português do Brasil pelo canal Save Sincero.", CAPA,
     JOGOS="\n".join(map(cartao, jogos)), BUSCA=busca if len(jogos) >= BUSCA_A_PARTIR else "")
 for j in jogos:
-    pagina_do_jogo(j)
+    if not j.get("sem_ficha"):
+        pagina_do_jogo(j)
 
 # ASSUNTOS: some com as páginas de textos que foram apagados e monta as que existem
 for velha in [*site.glob("assunto-*.html"), site / "assuntos.html"]:

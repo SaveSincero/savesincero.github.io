@@ -1,4 +1,4 @@
-# Roda a cada mudança e de 3 em 3 horas: procura vídeo novo no canal, monta as páginas e publica.
+# Roda a cada mudança e de 3 em 3 horas: procura vídeo novo no canal e tradução nova no GitHub, monta as páginas e publica.
 name: Atualizar o site
 on:
   push:
@@ -21,6 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python fontes/videos.py
+      - run: python fontes/traducoes.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: python fontes/gerar.py
       - name: Guardar o que mudou
         run: |
