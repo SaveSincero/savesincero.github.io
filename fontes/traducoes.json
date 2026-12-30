@@ -1,0 +1,22 @@
+[
+  {
+    "link": "https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr",
+    "data": "2026-12-21",
+    "versao": "v1.0",
+    "versao_data": "2026-12-21",
+    "nome": "Sleeping Dogs: Definitive Edition",
+    "onde": "PC",
+    "resumo": "Tradução para português do Brasil do Sleeping Dogs: Definitive Edition (Steam): menus, missões, legendas e todas as DLCs.",
+    "arte": "imagens/fundo-jogos.jpg"
+  },
+  {
+    "link": "https://github.com/SaveSincero/jak2-traducao-ptbr",
+    "data": "2026-12-08",
+    "versao": "v1.2",
+    "versao_data": "2026-12-26",
+    "nome": "Jak II",
+    "onde": "PS2",
+    "resumo": "Tradução para português do Brasil do Jak II (PS2, versão americana): patch xdelta com menus, missões e legendas em PT-BR.",
+    "arte": "imagens/fundo-jogos.jpg"
+  }
+]
