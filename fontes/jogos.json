@@ -144,5 +144,69 @@
       "credito": "<a href=\"https://www.youtube.com/watch?v=VwaD29ZQjAA\">Mr. Free Gameplay</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/deed.pt-br\">CC BY</a>, editado e legendado"
     },
     "foto_inicio": "imagens/sleeping-dogs-legenda-perto.jpg"
+  },
+  {
+    "nome": "L.A. Rush",
+    "onde": "PS2",
+    "resumo": "História, menus, dicas e os avisos das corridas.",
+    "link": "https://github.com/SaveSincero/la-rush-traducao-ptbr",
+    "arte": "imagens/la-rush-arte.jpg",
+    "logo": "",
+    "pagina": "la-rush",
+    "em_portugues": [
+      "Legendas da história, das ligações e da oficina",
+      "Menus, dicas, objetivos e resultados",
+      "Frases dos bairros e visor do celular",
+      "Avisos da tela durante as provas"
+    ],
+    "em_ingles": [
+      "As vozes",
+      "Os avisos legais do começo",
+      "Palavras desenhadas no mapa"
+    ],
+    "fotos": [
+      [
+        "imagens/la-rush-legendas-em-portugues.jpg",
+        "Legenda das cenas"
+      ],
+      [
+        "imagens/la-rush-menu.jpg",
+        "Menu principal"
+      ],
+      [
+        "imagens/la-rush-corrida-rapida.jpg",
+        "Corrida rápida"
+      ],
+      [
+        "imagens/la-rush-avisos.jpg",
+        "Avisos da corrida"
+      ]
+    ],
+    "versoes": [
+      {
+        "nome": "PS2",
+        "arquivo": "tem Completo no nome",
+        "precisa": "Sua cópia do L.A. Rush americano (SLUS-21112) em ISO, feita do seu disco. Outras versões não servem.",
+        "passos": [
+          "Faça uma cópia da sua ISO, porque a tradução é gravada por cima do arquivo.",
+          "Baixe e abra o <a href=\"https://github.com/marco-calautti/DeltaPatcher/releases\">Delta Patcher</a>, no Windows.",
+          "Em <b>Original file</b>, escolha a ISO. Em <b>XDelta patch</b>, escolha a tradução.",
+          "Clique em <b>Apply patch</b>.",
+          "Abra o jogo no PCSX2. Ele já começa em português."
+        ],
+        "dica": "Joga pelas conquistas? Baixe o arquivo que tem RetroAchievements no nome. Nele, alguns avisos da tela continuam em inglês."
+      }
+    ],
+    "data": "2026-12-31",
+    "gameplay": {
+      "video": "videos/la-rush-gameplay.mp4",
+      "capa": "videos/la-rush-gameplay.jpg",
+      "credito": ""
+    },
+    "mostra": {
+      "video": "videos/la-rush.mp4",
+      "capa": "videos/la-rush.jpg",
+      "credito": ""
+    }
   }
 ]
