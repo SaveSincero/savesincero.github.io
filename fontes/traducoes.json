@@ -1,5 +1,15 @@
 [
   {
+    "link": "https://github.com/SaveSincero/la-rush-traducao-ptbr",
+    "data": "2026-12-31",
+    "versao": "v1.0",
+    "versao_data": "2026-12-31",
+    "nome": "L.A. Rush",
+    "onde": "PS2",
+    "resumo": "Tradução para português do Brasil do L.A. Rush (PS2, versão americana): patch xdelta com menus e legendas em PT-BR.",
+    "arte": "imagens/gh-la-rush-traducao-ptbr.png"
+  },
+  {
     "link": "https://github.com/SaveSincero/sleeping-dogs-traducao-ptbr",
     "data": "2026-12-21",
     "versao": "v1.0",
